@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resume | REHAN AKHTAR</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+<aside>
+<div class="monogram" aria-hidden="true">RA</div>
+<p class="who">REHAN AKHTAR</p>
+<p class="role">CSE, 5th Semester</p>
+<nav>
+<a href="index.html">Home</a>
+<a href="resume.html" class="active" aria-current="page">Resume</a>
+<a href="biodata.html">Bio-data</a>
+</nav>
+<button id="theme" type="button">Dark mode</button>
+</aside>
+<main>
+<header class="head">
+<h1>Resume</h1>
+<address>USN 1HM24CR073<br><a
+href="mailto:rehanakhtar25766@gmail.com">rehanakhtar25766@gmail.com</a> | +91
+8590635610</address>
+<button type="button" class="btn print">Print / Save as PDF</button>
+</header>
+<div class="tabs" role="group" aria-label="Resume sections">
+<button type="button" data-tab="objective" aria-pressed="true">Objective</button>
+<button type="button" data-tab="education" aria-pressed="false">Education</button>
+<button type="button" data-tab="skills" aria-pressed="false">Skills</button>
+<button type="button" data-tab="projects" aria-pressed="false">Projects</button>
+</div>
+<section class="panel" id="objective">
+<h2>Career objective</h2>
+<p>To start my career as a software developer where I can apply my programming skills and
+keep learning.</p>
+</section>
+<section class="panel" id="education">
+<h2>Education</h2>
+<ol class="timeline">
+<li><time>2028</time><h3>B.E. in Computer Science</h3><p>Sri Siddhartha School of
+Engineering, Tumakuru</p></li>
+<li><h3>Class XII</h3><p>St Rita's College, Kerala</p></li>
+<li><h3>Class X</h3><p>Al Ameen Public School, Kerala</p></li>
+</ol>
+</section>
+<section class="panel" id="skills">
+<h2>Technical skills</h2>
+<ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+<li>React.js</li><li>Firebase</li><li>Git / GitHub</li><li>Microsoft Excel</li></ul>
+</section>
+<section class="panel" id="projects">
+<h2>Projects</h2>
+<h3>CampusPulse</h3>
+<p>A college clubs and events platform built with React and Firebase, with role-based
+access, event RSVP, gallery and member chat.</p>
+<h3>Web First Search</h3>
+<p>An AI chatbot that searches the live web before answering:
+<a href="https://chatbot-kappa-three-79.vercel.app/">chatbot-kappa-three-79.vercel.app</a></p>
+</section>
+<footer>&copy; <span id="year"></span> REHAN AKHTAR</footer>
+</main>
+</div>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
